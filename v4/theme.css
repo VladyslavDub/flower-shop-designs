@@ -1,0 +1,9 @@
+:root{--bg:#e9eee3;--ink:#2e3a2d;--muted:#667563;--accent:#c4673f;--accent-d:#a8532f;--card:#f6f8f2;--line:#cfd8c5;--hdr-bg:#dfe7d6;--demo-bg:#c4673f;--demo-ink:#fff;--season-bg:#f2dccf;--season-ink:#6b3418;--info-h:#a8532f;
+--radius:18px;--btn-radius:999px;--font-body:"Nunito",system-ui,sans-serif;--font-head:"Fraunces",Georgia,serif;--thumb-ratio:1/1}
+.logo{font-weight:600}.hero-split{grid-template-columns:1fr 1fr;padding:56px 16px}
+.hero-split .hero-img{aspect-ratio:1/1;border-radius:50%;border:10px solid #f6f8f2;box-shadow:0 0 0 2px #c4673f;max-width:420px;justify-self:center}
+.hero-split h1{font-weight:600}
+.thumb{border-radius:50%;margin:14px 14px 0;aspect-ratio:1/1}.card{border:0;text-align:center}
+.card-body{align-items:center}.card .btn{width:100%}
+.chip.on{background:#2e3a2d;border-color:#2e3a2d}
+.info div{background:#f6f8f2;border:0;border-left:6px solid #c4673f;border-radius:6px}

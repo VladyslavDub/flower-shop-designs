@@ -1,0 +1,19 @@
+:root{--bg:#fff8f3;--ink:#2d1b2e;--muted:#80667a;--accent:#f0507a;--accent-d:#d63a66;--card:#fff;--line:#f3dfd8;--hdr-bg:rgba(255,248,243,.92);--demo-bg:linear-gradient(90deg,#ff8a3d,#f0507a,#9b4dca);--demo-ink:#fff;--season-bg:linear-gradient(90deg,#ffe3cf,#ffd1e0);--season-ink:#6b2140;--info-h:#d63a66;
+--radius:22px;--btn-radius:999px;--font-body:"Poppins",system-ui,sans-serif;--font-head:"Poppins",system-ui,sans-serif;--thumb-ratio:3/4}
+.demo-bar{background:var(--demo-bg)}.top{backdrop-filter:blur(8px)}
+.logo{font-weight:800;background:linear-gradient(90deg,#ff8a3d,#f0507a,#9b4dca);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cart-btn,.btn{background:linear-gradient(90deg,#ff8a3d,#f0507a)}.btn:hover{filter:brightness(.93);background:linear-gradient(90deg,#ff8a3d,#f0507a)}
+.hero-full{position:relative;max-width:none;margin:0;padding:0;display:flex;align-items:center;min-height:min(72vh,540px)}
+.hero-full .hero-img{position:absolute;inset:0;height:100%}
+.hero-full::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,138,61,.75),rgba(155,77,202,.7))}
+.hero-full .hero-text{position:relative;z-index:1;color:#fff;max-width:620px;padding:48px 16px 48px max(16px,calc((100vw - 1000px)/2 + 16px))}
+.hero-full h1{font-weight:800;font-size:clamp(36px,7vw,72px)}.hero-full .eyebrow{color:#fff;opacity:.9}
+.hero-full .btn{background:#fff;color:#d63a66}
+h2{font-weight:800}
+.card{position:relative;border:0;color:#fff;min-height:340px}.thumb{position:absolute;inset:0;aspect-ratio:auto}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(45,15,40,.88))}
+.card-body{position:relative;z-index:1;margin-top:auto;padding:16px}.card p{color:#f3dcec}.card h3{font-size:19px}
+.price{color:#ffd1a8}.card .btn{background:#fff;color:#d63a66}.card .btn:hover{background:#ffe3ec}
+.chip.on{background:linear-gradient(90deg,#ff8a3d,#f0507a);border-color:transparent}
+.info div{border:0;box-shadow:0 10px 30px -16px rgba(155,77,202,.5)}
+.lang button.on{background:#9b4dca;color:#fff}

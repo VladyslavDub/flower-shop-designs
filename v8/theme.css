@@ -1,0 +1,14 @@
+:root{--bg:#faf5ec;--ink:#3a1b24;--muted:#8a6f6f;--accent:#6e1f35;--accent-d:#531526;--card:#fffdf8;--line:#e3d3b4;--hdr-bg:#faf5ec;--demo-bg:#6e1f35;--demo-ink:#e8d5a3;--season-bg:#efe3c8;--season-ink:#6e1f35;--info-h:#6e1f35;
+--radius:2px;--btn-radius:2px;--font-body:"Raleway",system-ui,sans-serif;--font-head:"Bodoni Moda",Georgia,serif;--thumb-ratio:4/5}
+.logo{font-size:30px;font-style:italic;font-weight:400}.logo span{color:#a4864a}
+.hero-split{grid-template-columns:1fr 1fr;padding:56px 16px;gap:40px}
+.hero-split .hero-img{aspect-ratio:4/5;max-height:520px;outline:1px solid #c9a45c;outline-offset:10px}
+.hero-split h1{font-weight:400;font-style:italic;font-size:clamp(34px,5.5vw,60px)}
+.eyebrow{color:#a4864a;letter-spacing:.3em;font-size:12px}
+.btn{letter-spacing:.16em;text-transform:uppercase;font-size:12px;padding:14px 30px}
+h2{text-align:center;font-weight:400;font-style:italic;font-size:38px}
+h2::before,h2::after{content:"❦";color:#c9a45c;font-style:normal;font-size:20px;margin:0 14px;vertical-align:middle}
+.filters{justify-content:center}.chip{border-radius:2px;letter-spacing:.1em;font-size:12px;text-transform:uppercase}
+.card{border:1px solid var(--line);padding:10px;background:#fffdf8}.card-body{text-align:center}.card h3{font-family:var(--font-head);font-weight:400;font-size:20px}
+.price{color:#6e1f35;font-weight:600}.card .btn{background:none;color:#6e1f35;border:1px solid #6e1f35}.card .btn:hover{background:#6e1f35;color:#fff}
+.info div{text-align:center;border-color:#d8c498}.lang button.on{background:#6e1f35}

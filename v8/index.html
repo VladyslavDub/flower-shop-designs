@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flora – Ivory Bordeaux</title>
+<meta name="description" content="Ukázkový web květinářství: katalog kytic, objednávka s doručením po Praze nebo osobním odběrem.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="theme.css">
+<script>window.PHOTO_DIR="../shared/photos/";</script>
+</head>
+<body>
+<div class="demo-bar" data-i18n="demo"></div>
+
+<header class="top">
+  <a class="logo" href="#">Flora<span data-i18n="logoSub"></span></a>
+  <nav>
+    <a href="#katalog" data-i18n="navBouquets"></a>
+    <a href="#doruceni" data-i18n="navDelivery"></a>
+    <a href="#kontakt" data-i18n="navContact"></a>
+  </nav>
+  <div class="lang" id="lang"><button data-l="cs">CS</button><button data-l="uk">UK</button><button data-l="en">EN</button></div>
+  <button class="cart-btn" id="cartOpen" data-i18n-aria="cartOpen"><span data-i18n="cart"></span> <b id="cartCount">0</b></button>
+</header>
+
+<section class="hero hero-split">
+  <div class="hero-text">
+    <p class="eyebrow" data-i18n="eyebrow"></p>
+    <h1 data-i18n="h1"></h1>
+    <p data-i18n="lead"></p>
+    <a class="btn" href="#katalog" data-i18n="choose"></a>
+  </div>
+  <img class="hero-img" src="../shared/photos/9.jpg" alt="" aria-hidden="true">
+</section>
+
+<section class="season">
+  <span data-i18n="season" data-html></span>
+</section>
+
+<main id="katalog">
+  <h2 data-i18n="catalog"></h2>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<section class="info" id="doruceni">
+  <div>
+    <h3 data-i18n="i1t"></h3>
+    <p data-i18n="i1p"></p>
+  </div>
+  <div>
+    <h3 data-i18n="i2t"></h3>
+    <p data-i18n="i2p"></p>
+  </div>
+  <div>
+    <h3 data-i18n="i3t"></h3>
+    <p data-i18n="i3p"></p>
+  </div>
+</section>
+
+<footer id="kontakt">
+  <p><b data-i18n="fName"></b></p>
+  <p data-i18n="fAddr"></p>
+  <p class="small" data-i18n="fNote"></p>
+</footer>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head"><h3 data-i18n="yourCart"></h3><button id="cartClose" data-i18n-aria="close">×</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-total"><span data-i18n="subtotal"></span> <b id="subtotal">0 Kč</b></div>
+  <form id="orderForm" novalidate>
+    <label><span data-i18n="name"></span><input name="name" required autocomplete="name"></label>
+    <label><span data-i18n="phone"></span><input name="phone" required type="tel" autocomplete="tel"></label>
+    <fieldset>
+      <legend data-i18n="mode"></legend>
+      <label class="radio"><input type="radio" name="mode" value="delivery" checked> <span data-i18n="modeDel"></span></label>
+      <label class="radio"><input type="radio" name="mode" value="pickup"> <span data-i18n="modePick"></span></label>
+    </fieldset>
+    <div id="addrWrap"><label><span data-i18n="address"></span><input name="address" autocomplete="street-address"></label></div>
+    <label><span data-i18n="date"></span><input name="date" type="date" required></label>
+    <label><span data-i18n="note"></span><textarea name="note" rows="2"></textarea></label>
+    <div class="cart-total"><span data-i18n="total"></span> <b id="total">0 Kč</b></div>
+    <p class="error" id="formError" role="alert"></p>
+    <button class="btn full" type="submit" data-i18n="submit"></button>
+  </form>
+  <div id="done" class="done" hidden>
+    <h3 data-i18n="thanks"></h3>
+    <p data-i18n="thanksP"></p>
+    <button class="btn" id="doneClose" data-i18n="close"></button>
+  </div>
+</aside>
+<div class="overlay" id="overlay"></div>
+
+<script src="../shared/app.js"></script>
+</body>
+</html>
